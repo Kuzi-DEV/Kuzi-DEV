@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="442" viewBox="0 0 760 442" role="img"
+ aria-label="Terminal: Kuzi, ML engineer and data scientist. Kaggle silver medal, rank 174 of 3,947. Author of tokio-ai on PyPI. Training a 1.7B agent model on a 4 GB GPU.">
+<style>text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;white-space:pre}@keyframes l0{0%,7.50%{opacity:0}8.30%,93%{opacity:1}100%{opacity:0}}.l0{animation:l0 20.0s linear infinite;opacity:0}@keyframes l1{0%,9.50%{opacity:0}10.30%,93%{opacity:1}100%{opacity:0}}.l1{animation:l1 20.0s linear infinite;opacity:0}@keyframes l3{0%,14.50%{opacity:0}15.30%,93%{opacity:1}100%{opacity:0}}.l3{animation:l3 20.0s linear infinite;opacity:0}@keyframes l4{0%,16.50%{opacity:0}17.30%,93%{opacity:1}100%{opacity:0}}.l4{animation:l4 20.0s linear infinite;opacity:0}@keyframes l5{0%,18.50%{opacity:0}19.30%,93%{opacity:1}100%{opacity:0}}.l5{animation:l5 20.0s linear infinite;opacity:0}@keyframes l7{0%,23.50%{opacity:0}24.30%,93%{opacity:1}100%{opacity:0}}.l7{animation:l7 20.0s linear infinite;opacity:0}@keyframes l8{0%,25.50%{opacity:0}26.30%,93%{opacity:1}100%{opacity:0}}.l8{animation:l8 20.0s linear infinite;opacity:0}@keyframes l10{0%,30.50%{opacity:0}31.30%,93%{opacity:1}100%{opacity:0}}.l10{animation:l10 20.0s linear infinite;opacity:0}@keyframes l11{0%,32.50%{opacity:0}33.30%,93%{opacity:1}100%{opacity:0}}.l11{animation:l11 20.0s linear infinite;opacity:0}@keyframes l12{0%,34.50%{opacity:0}35.30%,93%{opacity:1}100%{opacity:0}}.l12{animation:l12 20.0s linear infinite;opacity:0}@keyframes l14{0%,39.50%{opacity:0}40.30%,93%{opacity:1}100%{opacity:0}}.l14{animation:l14 20.0s linear infinite;opacity:0}@keyframes l15{0%,41.50%{opacity:0}42.30%,93%{opacity:1}100%{opacity:0}}.l15{animation:l15 20.0s linear infinite;opacity:0}@keyframes cur{0%,44.50%{opacity:0}45.00%,93%{opacity:1}100%{opacity:0}}.cur{animation:cur 20.0s linear infinite;opacity:0}@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}.blink{animation:blink 1s step-end infinite}
+@media (prefers-reduced-motion: reduce){text,g,rect{animation:none!important;opacity:1!important}}</style>
+<rect width="760" height="442" rx="10" fill="#0d1117" stroke="#30363d"/>
+<circle cx="22" cy="20" r="6" fill="#ff5f57"/><circle cx="42" cy="20" r="6" fill="#febc2e"/><circle cx="62" cy="20" r="6" fill="#28c840"/>
+<text x="380" y="24" fill="#6e7681" text-anchor="middle" style="font-size:12px">kuzi@lab: ~</text>
+<text class="l0" x="22" y="52" fill="#7ee787" font-weight="700"><tspan fill="#7ee787">$</tspan><tspan fill="#e6edf3"> whoami</tspan></text>
+<text class="l1" x="22" y="74" fill="#9da7b3">kuzi · ML engineer &amp; data scientist · United States</text>
+<text class="l3" x="22" y="118" fill="#7ee787" font-weight="700"><tspan fill="#7ee787">$</tspan><tspan fill="#e6edf3"> kaggle results --best</tspan></text>
+<text class="l4" x="22" y="140" fill="#f2cc60" font-weight="700">BioHub Cell Tracking     SILVER MEDAL   rank 174 / 3,947   top 4.4%</text>
+<text class="l5" x="22" y="162" fill="#9da7b3">12+ competitions: cell tracking, mass spectra, medical imaging, LLM agents</text>
+<text class="l7" x="22" y="206" fill="#7ee787" font-weight="700"><tspan fill="#7ee787">$</tspan><tspan fill="#e6edf3"> pip install tokio-ai</tspan></text>
+<text class="l8" x="22" y="228" fill="#58a6ff">Successfully installed tokio-ai-0.7.1</text>
+<text class="l10" x="22" y="272" fill="#7ee787" font-weight="700"><tspan fill="#7ee787">$</tspan><tspan fill="#e6edf3"> tail -n 2 agent/train.log</tspan></text>
+<text class="l11" x="22" y="294" fill="#9da7b3">model  Qwen3-1.7B + QLoRA r=16, trained on a 4 GB RTX 3050 Ti</text>
+<text class="l12" x="22" y="316" fill="#9da7b3">test   set A 63.5 / 100, set B 63.8 / 100 fully correct (4-seed mean)</text>
+<text class="l14" x="22" y="360" fill="#7ee787" font-weight="700"><tspan fill="#7ee787">$</tspan><tspan fill="#e6edf3"> cat rule.txt</tspan></text>
+<text class="l15" x="22" y="382" fill="#f2cc60" font-weight="700">if it can&#x27;t survive a null test, it isn&#x27;t a result</text>
+<g class="cur"><text x="22" y="404" fill="#7ee787" font-weight="700">$</text><rect class="blink" x="36" y="391" width="9" height="16" fill="#e6edf3"/></g>
+</svg>

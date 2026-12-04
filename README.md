@@ -79,8 +79,8 @@ class Kuzi:
   <img src="https://raw.githubusercontent.com/Kuzi-DEV/Kuzi-DEV/output/snake-dark.svg" alt="Contribution snake" />
 </p>
 
-## ✍️ Random Dev Quote
+## 🖥️ kuzi@lab
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random dev quote" />
+  <img src="terminal.svg" alt="Terminal: Kuzi, ML engineer and data scientist. Kaggle silver medal, rank 174 of 3,947. Installs tokio-ai 0.7.1 from PyPI. Training a 1.7B agent model on a 4 GB GPU. Rule: if it can't survive a null test, it isn't a result." />
 </p>
