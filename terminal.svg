@@ -11,7 +11,7 @@
 <text class="l4" x="22" y="140" fill="#f2cc60" font-weight="700">BioHub Cell Tracking     SILVER MEDAL   rank 174 / 3,947   top 4.4%</text>
 <text class="l5" x="22" y="162" fill="#9da7b3">12+ competitions: cell tracking, mass spectra, medical imaging, LLM agents</text>
 <text class="l7" x="22" y="206" fill="#7ee787" font-weight="700"><tspan fill="#7ee787">$</tspan><tspan fill="#e6edf3"> pip install tokio-ai</tspan></text>
-<text class="l8" x="22" y="228" fill="#58a6ff">Successfully installed tokio-ai-0.7.1</text>
+<text class="l8" x="22" y="228" fill="#58a6ff">Successfully installed tokio-ai-0.7.2</text>
 <text class="l10" x="22" y="272" fill="#7ee787" font-weight="700"><tspan fill="#7ee787">$</tspan><tspan fill="#e6edf3"> tail -n 2 agent/train.log</tspan></text>
 <text class="l11" x="22" y="294" fill="#9da7b3">model  Qwen3-1.7B + QLoRA r=16, trained on a 4 GB RTX 3050 Ti</text>
 <text class="l12" x="22" y="316" fill="#9da7b3">test   set A 63.5 / 100, set B 63.8 / 100 fully correct (4-seed mean)</text>

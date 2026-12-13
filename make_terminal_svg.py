@@ -20,7 +20,7 @@ LINES = [
     ("out", "12+ competitions: cell tracking, mass spectra, medical imaging, LLM agents"),
     ("gap", ""),
     ("in", "$ pip install tokio-ai"),
-    ("ok", "Successfully installed tokio-ai-0.7.1"),
+    ("ok", "Successfully installed tokio-ai-0.7.2"),
     ("gap", ""),
     ("in", "$ tail -n 2 agent/train.log"),
     ("out", "model  Qwen3-1.7B + QLoRA r=16, trained on a 4 GB RTX 3050 Ti"),
